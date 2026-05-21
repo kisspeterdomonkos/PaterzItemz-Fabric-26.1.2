@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:golden_sword",
+  "base": "paterzitemz:molten_sword",
+  "addition": "minecraft:mossy_cobblestone",
+  "result": {
+    "id": "paterzitemz:bloodforge_blade"
+  }
+}

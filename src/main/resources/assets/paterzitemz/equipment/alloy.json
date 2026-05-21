@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "paterzitemz:alloy"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "paterzitemz:alloy"
+      }
+    ]
+  }
+}

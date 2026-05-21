@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "paterzitemz:bronze_chestplate",
+    "paterzitemz:steel_chestplate",
+    "paterzitemz:alloy_chestplate",
+    "paterzitemz:pig_iron_chestplate"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": "paterzitemz:raw_bronze",
+  "result": {
+    "id": "paterzitemz:bronze_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 100
+}

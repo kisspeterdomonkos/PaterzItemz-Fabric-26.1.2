@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:stone_sword",
+  "base": "paterzitemz:molten_sword",
+  "addition": "minecraft:mossy_cobblestone",
+  "result": {
+    "id": "paterzitemz:old_blade"
+  }
+}

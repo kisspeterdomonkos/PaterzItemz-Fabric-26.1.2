@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:golden_sword",
+  "base": "paterzitemz:molten_sword",
+  "addition": "minecraft:gold_block",
+  "result": {
+    "id": "paterzitemz:stormsoul"
+  }
+}

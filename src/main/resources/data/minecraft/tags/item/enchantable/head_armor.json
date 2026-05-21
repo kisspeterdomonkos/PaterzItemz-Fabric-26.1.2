@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "paterzitemz:bronze_helmet",
+    "paterzitemz:steel_helmet",
+    "paterzitemz:alloy_helmet",
+    "paterzitemz:pig_iron_helmet"
+  ]
+}

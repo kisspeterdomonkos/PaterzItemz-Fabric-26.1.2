@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "paterzitemz:alloy_upgrade_kit",
+  "base": "paterzitemz:steel_leggings",
+  "addition": "paterzitemz:alloy_ingot",
+  "result": {
+    "id": "paterzitemz:alloy_leggings"
+  }
+}

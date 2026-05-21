@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": "paterzitemz:bronze_ingot",
+    "B": "minecraft:coal"
+  },
+  "result": {
+    "id": "paterzitemz:bronze_upgrade_kit"
+  }
+}

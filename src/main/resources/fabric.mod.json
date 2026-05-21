@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "paterzitemz",
+	"version": "${version}",
+	"name": "Paterz Itemz",
+	"description": "Adding new materials and weapons into the game",
+	"authors": [
+		"kisspd"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/paterzitemz/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"hu.kisspd.paterzitemz.PaterzItemz"
+		],
+		"fabric-datagen": [
+			"hu.kisspd.paterzitemz.PaterzItemzDataGenerator"
+		],
+        "client": [
+          "hu.kisspd.paterzitemz.PaterzItemzClient"
+        ]
+	},
+	"mixins": [
+		"paterzitemz.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": "paterzitemz:pig_iron_ingot",
+    "B": "minecraft:coal"
+  },
+  "result": {
+    "id": "paterzitemz:pig_iron_upgrade_kit"
+  }
+}

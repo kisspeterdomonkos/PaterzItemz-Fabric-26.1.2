@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "paterzitemz:tin_ore",
+    "paterzitemz:deepslate_tin_ore",
+    "paterzitemz:tin_block",
+    "paterzitemz:bronze_block",
+    "paterzitemz:steel_block",
+    "paterzitemz:alloy_block",
+    "paterzitemz:pig_iron_block"
+  ]
+}

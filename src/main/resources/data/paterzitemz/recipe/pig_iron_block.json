@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": "paterzitemz:pig_iron_ingot"
+  },
+  "result": {
+    "id": "paterzitemz:pig_iron_block"
+  }
+}

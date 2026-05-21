@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "paterzitemz:oxidized_copper_ingot",
+    "paterzitemz:oxidized_copper_ingot",
+    "paterzitemz:oxidized_copper_ingot",
+    "paterzitemz:oxidized_copper_ingot",
+    "paterzitemz:tin_ingot",
+    "paterzitemz:tin_ingot",
+    "paterzitemz:tin_ingot",
+    "paterzitemz:tin_ingot"
+  ],
+  "result": {
+    "id": "paterzitemz:raw_pig_iron"
+  }
+}

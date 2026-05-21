@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "paterzitemz:pig_iron_upgrade_kit",
+  "base": "minecraft:iron_chestplate",
+  "addition": "paterzitemz:pig_iron_ingot",
+  "result": {
+    "id": "paterzitemz:pig_iron_chestplate"
+  }
+}

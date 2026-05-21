@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": "minecraft:tropical_fish",
+  "result": {
+    "id": "paterzitemz:cooked_tropical_fish"
+  },
+  "experience": 0.4,
+  "cookingtime": 100
+}

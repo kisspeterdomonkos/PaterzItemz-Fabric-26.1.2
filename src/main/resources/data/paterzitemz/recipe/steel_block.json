@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": "paterzitemz:steel_ingot"
+  },
+  "result": {
+    "id": "paterzitemz:steel_block"
+  }
+}

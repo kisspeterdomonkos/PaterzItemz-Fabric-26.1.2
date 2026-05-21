@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": "minecraft:magma_cream",
+    "B": "minecraft:coal"
+  },
+  "result": {
+    "id": "paterzitemz:molten_upgrade_kit"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "paterzitemz:bronze_pickaxe",
+    "paterzitemz:bronze_axe",
+    "paterzitemz:bronze_shovel",
+    "paterzitemz:bronze_hoe",
+    "paterzitemz:steel_pickaxe",
+    "paterzitemz:steel_axe",
+    "paterzitemz:steel_shovel",
+    "paterzitemz:steel_hoe",
+    "paterzitemz:alloy_pickaxe",
+    "paterzitemz:alloy_axe",
+    "paterzitemz:alloy_shovel",
+    "paterzitemz:alloy_hoe",
+    "paterzitemz:pig_iron_pickaxe",
+    "paterzitemz:pig_iron_axe",
+    "paterzitemz:pig_iron_shovel",
+    "paterzitemz:pig_iron_hoe"
+  ]
+}

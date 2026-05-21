@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "paterzitemz:alloy_sword",
+    "paterzitemz:bronze_sword",
+    "paterzitemz:pig_iron_sword",
+    "paterzitemz:bloodforge_blade",
+    "paterzitemz:bloodforge_katana",
+    "paterzitemz:molten_sword",
+    "paterzitemz:old_blade"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "paterzitemz:block/efficient_furnace_top",
+    "front": "paterzitemz:block/efficient_furnace_front_on",
+    "side": "paterzitemz:block/efficient_furnace_side"
+  }
+}

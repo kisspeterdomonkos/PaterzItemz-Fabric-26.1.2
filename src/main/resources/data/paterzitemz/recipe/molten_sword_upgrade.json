@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "paterzitemz:molten_upgrade_kit",
+  "base": "paterzitemz:alloy_sword",
+  "addition": "minecraft:nether_star",
+  "result": {
+    "id": "paterzitemz:molten_sword"
+  }
+}

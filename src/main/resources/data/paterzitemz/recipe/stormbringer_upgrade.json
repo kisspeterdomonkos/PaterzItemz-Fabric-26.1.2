@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:iron_sword",
+  "base": "paterzitemz:molten_sword",
+  "addition": "minecraft:iron_block",
+  "result": {
+    "id": "paterzitemz:stormbringer"
+  }
+}

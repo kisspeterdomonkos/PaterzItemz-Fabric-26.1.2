@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "paterzitemz:raw_squid_ring",
+  "result": {
+    "id": "paterzitemz:cooked_squid_ring"
+  },
+  "experience": 0.4,
+  "cookingtime": 200
+}

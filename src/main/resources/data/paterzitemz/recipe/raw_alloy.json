@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "paterzitemz:bronze_ingot",
+    "paterzitemz:bronze_ingot",
+    "paterzitemz:bronze_ingot",
+    "paterzitemz:bronze_ingot",
+    "paterzitemz:steel_ingot",
+    "paterzitemz:steel_ingot",
+    "paterzitemz:steel_ingot",
+    "paterzitemz:steel_ingot"
+  ],
+  "result": {
+    "id": "paterzitemz:raw_alloy"
+  }
+}

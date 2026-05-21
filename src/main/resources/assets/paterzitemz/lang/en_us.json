@@ -1,0 +1,89 @@
+{
+  "item.paterzitemz.bronze_ingot": "Bronze Ingot",
+  "item.paterzitemz.tin_ingot": "Tin Ingot",
+  "item.paterzitemz.steel_ingot": "Steel Ingot",
+  "item.paterzitemz.alloy_ingot": "Alloy Ingot",
+  "item.paterzitemz.pig_iron_ingot": "Pig Iron Ingot",
+
+  "item.paterzitemz.raw_squid_ring": "Raw Squid Ring",
+  "item.paterzitemz.cooked_squid_ring": "Cooked Squid Ring",
+  "item.paterzitemz.cooked_tropical_fish": "Cooked Tropical Fish",
+  "item.paterzitemz.gruel": "Gruel",
+
+  "item.paterzitemz.raw_bronze": "Raw Bronze",
+  "item.paterzitemz.raw_tin": "Raw Tin",
+  "item.paterzitemz.raw_steel": "Raw Steel",
+  "item.paterzitemz.raw_alloy": "Raw Alloy",
+  "item.paterzitemz.raw_pig_iron": "Raw Pig Iron",
+
+  "item.paterzitemz.bronze_upgrade_kit": "Bronze Upgrade Kit",
+  "item.paterzitemz.steel_upgrade_kit": "Steel Upgrade Kit",
+  "item.paterzitemz.alloy_upgrade_kit": "Alloy Upgrade Kit",
+  "item.paterzitemz.molten_upgrade_kit": "Molten Upgrade Kit",
+  "item.paterzitemz.pig_iron_upgrade_kit": "Pig Iron Upgrade Kit",
+  "item.paterzitemz.recurved_bow_upgrade_kit": "Recurved Bow Upgrade Kit",
+
+  "item.paterzitemz.oxidized_copper_ingot": "Oxidized Copper Ingot",
+
+  "item.paterzitemz.bronze_sword": "Bronze Sword",
+  "item.paterzitemz.steel_sword": "Steel Sword",
+  "item.paterzitemz.alloy_sword": "Alloy Sword",
+  "item.paterzitemz.pig_iron_sword": "Pig Iron Sword",
+  "item.paterzitemz.molten_sword": "Molten Sword",
+  "item.paterzitemz.old_blade": "Old Blade",
+  "item.paterzitemz.bloodforge_blade": "Bloodforge Blade",
+  "item.paterzitemz.bloodforge_katana": "Bloodforge Katana",
+  "item.paterzitemz.stormbringer": "Stormbringer",
+  "item.paterzitemz.stormsoul": "Stormsoul",
+  "item.paterzitemz.recurved_bow": "Recurved Bow",
+
+  "item.paterzitemz.bronze_helmet": "Bronze Helmet",
+  "item.paterzitemz.bronze_chestplate": "Bronze Chestplate",
+  "item.paterzitemz.bronze_leggings": "Bronze Leggings",
+  "item.paterzitemz.bronze_boots": "Bronze Boots",
+
+  "item.paterzitemz.steel_helmet": "Steel Helmet",
+  "item.paterzitemz.steel_chestplate": "Steel Chestplate",
+  "item.paterzitemz.steel_leggings": "Steel Leggings",
+  "item.paterzitemz.steel_boots": "Steel Boots",
+
+  "item.paterzitemz.alloy_helmet": "Alloy Helmet",
+  "item.paterzitemz.alloy_chestplate": "Alloy Chestplate",
+  "item.paterzitemz.alloy_leggings": "Alloy Leggings",
+  "item.paterzitemz.alloy_boots": "Alloy Boots",
+
+  "item.paterzitemz.pig_iron_helmet": "Pig Iron Helmet",
+  "item.paterzitemz.pig_iron_chestplate": "Pig Iron Chestplate",
+  "item.paterzitemz.pig_iron_leggings": "Pig Iron Leggings",
+  "item.paterzitemz.pig_iron_boots": "Pig Iron Boots",
+
+  "item.paterzitemz.bronze_pickaxe": "Bronze Pickaxe",
+  "item.paterzitemz.steel_pickaxe": "Steel Pickaxe",
+  "item.paterzitemz.alloy_pickaxe": "Alloy Pickaxe",
+  "item.paterzitemz.pig_iron_pickaxe": "Pig Iron Pickaxe",
+
+  "item.paterzitemz.bronze_axe": "Bronze Axe",
+  "item.paterzitemz.steel_axe": "Steel Axe",
+  "item.paterzitemz.alloy_axe": "Alloy Axe",
+  "item.paterzitemz.pig_iron_axe": "Pig Iron Axe",
+
+  "item.paterzitemz.bronze_shovel": "Bronze Shovel",
+  "item.paterzitemz.steel_shovel": "Steel Shovel",
+  "item.paterzitemz.alloy_shovel": "Alloy Shovel",
+  "item.paterzitemz.pig_iron_shovel": "Pig Iron Shovel",
+
+  "item.paterzitemz.bronze_hoe": "Bronze Hoe",
+  "item.paterzitemz.steel_hoe": "Steel Hoe",
+  "item.paterzitemz.alloy_hoe": "Alloy Hoe",
+  "item.paterzitemz.pig_iron_hoe": "Pig Iron Hoe",
+
+  "block.paterzitemz.bronze_block": "Bronze Block",
+  "block.paterzitemz.steel_block": "Steel Block",
+  "block.paterzitemz.tin_block": "Tin Block",
+  "block.paterzitemz.tin_ore": "Tin Ore",
+  "block.paterzitemz.alloy_block": "Alloy Block",
+  "block.paterzitemz.pig_iron_block": "Pig Iron Block",
+  "block.paterzitemz.deepslate_tin_ore": "Deepslate Tin Ore",
+  "block.paterzitemz.efficient_furnace": "Efficient Furnace",
+  "container.paterzitemz.efficient_furnace": "Efficient Furnace"
+}

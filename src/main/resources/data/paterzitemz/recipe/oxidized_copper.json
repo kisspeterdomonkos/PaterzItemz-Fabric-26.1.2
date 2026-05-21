@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": "paterzitemz:oxidized_copper_ingot"
+  },
+  "result": {
+    "id": "minecraft:oxidized_copper"
+  }
+}

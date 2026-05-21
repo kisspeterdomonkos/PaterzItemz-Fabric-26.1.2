@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "paterzitemz:steel_upgrade_kit",
+  "base": "minecraft:iron_helmet",
+  "addition": "paterzitemz:steel_ingot",
+  "result": {
+    "id": "paterzitemz:steel_helmet"
+  }
+}

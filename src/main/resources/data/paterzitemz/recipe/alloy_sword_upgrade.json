@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "paterzitemz:alloy_upgrade_kit",
+  "base": "paterzitemz:steel_sword",
+  "addition": "paterzitemz:alloy_ingot",
+  "result": {
+    "id": "paterzitemz:alloy_sword"
+  }
+}
